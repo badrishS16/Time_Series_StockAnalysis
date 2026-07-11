@@ -1,2 +1,2 @@
 # Time_Series_StockAnalysis
-This project explores different ways to forecast Infosys (INFY) stock prices using both traditional and modern approaches. Stock markets are tricky — they show trends, seasonality, sudden jumps, and complex patterns — so no single method works best in every case. That’s why this project experiments with multiple models and compares their strengths.
+Developed a time series forecasting system to predict future closing prices of Infosys (INFY) stock using statistical and machine learning techniques. The objective was to compare multiple forecasting models and evaluate their effectiveness in capturing trends, seasonality, and market volatility.
